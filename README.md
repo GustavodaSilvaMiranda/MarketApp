@@ -18,7 +18,7 @@ It consumes an external API (Parcl) through a service layer.
 ## ⚙️ Installation
 
 ### 1. Clone repository
-```bash
+
 git clone https://github.com/GustavodaSilvaMiranda/MarketApp.git
 cd market-app
 
@@ -40,7 +40,7 @@ Copiar código
 EXTERNAL_API_URL=https://api.parcllabs.com/v1
 EXTERNAL_API_KEY=Bearer YOUR_API_KEY
 
-3. Frontend (Vue + Vite)
+## 3. Frontend (Vue + Vite)
 bash
 Copiar código
 # Install JS dependencies
