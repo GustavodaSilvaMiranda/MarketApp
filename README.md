@@ -19,7 +19,7 @@ It consumes an external API (Parcl) through a service layer.
 
 ### 1. Clone repository
 ```bash
-git clone https://github.com/YOUR_USER/market-app.git
+git clone https://github.com/GustavodaSilvaMiranda/MarketApp.git
 cd market-app
 
 2. Backend (Laravel)
